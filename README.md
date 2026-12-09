@@ -1,4 +1,4 @@
-# Infinimner
+# Infinimner v1.6
  - 这是什么：Zachtronics 开源 Infiniminer 的 MonoGame 移植版客户端，我们加了：
  - · 中英双语（设置面板按 L 切换，HUD/菜单跟随）
  - · 平滑鼠标视角（指数缓动 + 跳变钳制，修原版顿挫/切全屏天旋地转）
